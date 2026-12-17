@@ -1,0 +1,13 @@
+
+{
+  "validUser": {
+    "username": "testuser",
+    "password": "Bank123",
+    "expectedMessage": "Login successful"
+  },
+  "invalidUser": {
+    "username": "testuser",
+    "password": "Wrong123",
+    "expectedMessage": "Invalid credentials"
+  }
+}
