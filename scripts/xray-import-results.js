@@ -8,7 +8,7 @@ const clientId = process.env.XRAY_CLIENT_ID;
 const clientSecret = process.env.XRAY_CLIENT_SECRET;
 
 if (!clientId || !clientSecret) {
-  throw new Error('Xray credentials are missing from .env');
+  throw new Error('Xray credentials are missing from environment variables');
 }
 
 // Step 1: Authenticate with Xray
